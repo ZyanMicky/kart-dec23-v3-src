@@ -1,0 +1,23 @@
+/* Velvet Comet GP page shell: the canvas is the whole game, letterboxed on a dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #3b1d5e 0%, #1c1038 55%, #0d0820 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  color: #ffe9c9;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; overflow: hidden;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 3px rgba(255,190,90,.35);
+  background: #241243; cursor: pointer;
+}
+#hint {
+  position: absolute; left: 0; right: 0; bottom: -30px; text-align: center;
+  font-size: 14px; letter-spacing: .04em; color: #cdb8ff; opacity: .85;
+  pointer-events: none; white-space: nowrap;
+}
+@media (max-height: 760px) { #hint { display: none; } }
